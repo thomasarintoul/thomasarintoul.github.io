@@ -1,0 +1,194 @@
+---
+layout: archive
+title: "Wall of Appearances"
+permalink: /appearances/
+author_profile: true
+---
+
+Selected appearances and outreach activities are listed below. Some older engagements were recorded only as groups rather than as individual events and dates.
+
+<div class="talk-filters">
+  <button class="talk-filter all-filter active" type="button" data-filter="all" aria-pressed="true">
+    All
+  </button>
+
+  {% assign categories = "Research,Research Culture,Training and Facilitation,Invited,Science Communication,Outreach" | split: "," %}
+  {% for category in categories %}
+  <button class="talk-filter {{ category | slugify }}" type="button" data-filter="{{ category | slugify }}" aria-pressed="false">
+    {{ category }}
+  </button>
+  {% endfor %}
+</div>
+
+<ol class="talk-list" reversed>
+  {% for appearance in site.data.appearances %}
+  <li class="talk-entry"
+    {% for category in appearance.categories %}
+    data-category-{{ category | slugify }}="true"
+    {% endfor %}
+    {% for tag in appearance.tags %}
+    data-tag-{{ tag | slugify }}="true"
+    {% endfor %}
+  >
+    <b>{{ appearance.event }}</b>
+    {% if appearance.location %}, <em>{{ appearance.location }}</em>{% endif %}
+    {% if appearance.period %}, <em>{{ appearance.period }}</em>{% endif %}
+    <br>
+    <b><em>{{ appearance.title }}</em></b>
+    {% if appearance.link %}<a href="{{ appearance.link }}">(link)</a>{% endif %}
+    {% if appearance.details %}<p>{{ appearance.details }}</p>{% endif %}
+    <div class="talk-tags">
+      {% for category in appearance.categories %}
+      <span class="talk-tag {{ category | slugify }}">{{ category }}</span>
+      {% endfor %}
+      {% for tag in appearance.tags %}
+      <span class="talk-tag {{ tag | slugify }}">{{ tag }}</span>
+      {% endfor %}
+    </div>
+  </li>
+  {% endfor %}
+</ol>
+
+<style>
+.talk-filters {
+  margin-bottom: 2em;
+}
+
+.talk-filter {
+  margin: 0.25em;
+  padding: 0.35em 0.75em;
+  border: 2px solid var(--tag-color);
+  border-radius: 20px;
+  color: var(--tag-label-color, var(--tag-color));
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+.talk-filter:hover,
+.talk-filter.active {
+  color: var(--tag-active-color, white);
+  background: var(--tag-color);
+}
+
+.talk-entry {
+  margin-bottom: 2em;
+}
+
+.talk-entry p {
+  margin: 0.5em 0;
+}
+
+.talk-tags {
+  margin-top: 0.5em;
+}
+
+.talk-tag {
+  display: inline-block;
+  margin: 0 0.35em 0.25em 0;
+  padding: 0.2em 0.6em;
+  border: 1px solid var(--tag-color);
+  border-radius: 20px;
+  color: var(--tag-color);
+  background: transparent;
+  font-size: 0.7em;
+  font-weight: 700;
+}
+
+.talk-tag.science-communication,
+.talk-filter.science-communication {
+  --tag-color: #900b9c;
+}
+
+.talk-tag.outreach,
+.talk-filter.outreach {
+  --tag-color: #0072B2;
+}
+
+.talk-tag.research,
+.talk-filter.research {
+  --tag-color: #D55E00;
+  --tag-label-color: #913c00;
+  --tag-active-color: #1a1a1a;
+}
+
+.talk-tag.research-culture,
+.talk-filter.research-culture {
+  --tag-color: #0072B2;
+}
+
+.talk-tag.training-and-facilitation,
+.talk-filter.training-and-facilitation {
+  --tag-color: #56B4E9;
+}
+
+.talk-tag.invited,
+.talk-filter.invited {
+  --tag-color: #882255;
+}
+
+.talk-tag.speaker {
+  --tag-color: #CC79A7;
+}
+
+.talk-tag.conference {
+  --tag-color: #008f69;
+}
+
+.talk-tag.poster {
+  --tag-color: #5f9c46;
+}
+
+.talk-tag.workshop {
+  --tag-color: #b98109;
+}
+
+.talk-tag.seminar {
+  --tag-color: #56B4E9;
+}
+
+.talk-tag.panelist {
+  --tag-color: #44AA99;
+}
+
+.talk-tag.livestream {
+  --tag-color: #008f69;
+}
+
+.talk-tag.video {
+  --tag-color: #E69F00;
+}
+
+.all-filter {
+  --tag-color: #454545;
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const buttons = document.querySelectorAll(".talk-filter");
+  const appearances = document.querySelectorAll(".talk-entry");
+
+  buttons.forEach(button => {
+    button.addEventListener("click", function() {
+      const filter = this.dataset.filter;
+
+      buttons.forEach(item => {
+        item.classList.remove("active");
+        item.setAttribute("aria-pressed", "false");
+      });
+
+      this.classList.add("active");
+      this.setAttribute("aria-pressed", "true");
+
+      appearances.forEach(appearance => {
+        appearance.hidden = filter !== "all" &&
+          !appearance.hasAttribute("data-category-" + filter) &&
+          !appearance.hasAttribute("data-tag-" + filter);
+      });
+    });
+  });
+});
+</script>

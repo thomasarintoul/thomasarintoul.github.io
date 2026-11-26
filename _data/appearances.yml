@@ -1,0 +1,218 @@
+- event: "SIMBA/KIARA Team Meeting"
+  categories:
+    - Research
+  tags:
+    - Workshop
+  location: "University of Edinburgh"
+  period: "June 2026"
+  title: "Team meeting"
+
+- event: "AIMLAC AI Conference"
+  categories:
+    - Research
+  tags:
+    - Conference
+  location: "Cardiff"
+  period: "May 2026"
+  title: "Conference"
+
+- event: "Astronomy Forum"
+  categories:
+    - Research
+  tags:
+    - Speaker
+  location: "Cardiff"
+  period: "April 2026"
+  title: "KILOGAS: CO spectral asymmetries in observations and cosmological simulations"
+
+- event: "SURGE Collaboration Meeting"
+  categories:
+    - Research
+  tags:
+    - Workshop
+  location: "Cardiff"
+  period: "March 2026"
+  title: "Collaboration meeting"
+
+- event: "DiRAC GPU Portability Workshop"
+  categories:
+    - Research
+  tags:
+    - Workshop
+  location: "University of Nottingham"
+  period: "2026"
+  title: "Workshop"
+
+- event: "Astronomy on Tap Cardiff"
+  categories:
+    - Science Communication
+  tags:
+    - Panelist
+  location: "Cardiff"
+  period: "December 2025"
+  title: "Ask an Astronomer"
+  link: "https://youtu.be/bTq7oT7pnLg?si=tKURxyWwIwErStq3"
+
+- event: "Astronomy on Tap Cardiff"
+  categories:
+    - Science Communication
+  tags:
+    - Speaker
+  location: "Cardiff"
+  period: "November 2025"
+  title: "Banana for Scale: The biggest problem in studying galaxies"
+  link: "https://youtu.be/9-cE3UHy9FI?si=v2SbjAyEVkaMv6X_"
+
+- event: "ISM/Galaxies Meeting"
+  categories:
+    - Research
+  tags:
+    - Speaker
+  location: "Cardiff"
+  period: "November 2025"
+  title: "KILOGAS: Molecular gas asymmetries in observations and simulations"
+
+- event: "UK National Astronomy Meeting (NAM) 2025"
+  categories:
+    - Research
+    - Training and Facilitation
+  tags:
+    - Conference
+  location: "Durham University"
+  period: "July 2025"
+  title: "Session co-convenor - The ultimate fate of multiphase gas in galaxies: from giant molecular clouds to the virial radius "
+
+- event: "UK National Astronomy Meeting (NAM) 2025"
+  categories:
+    - Research
+  tags:
+    - Conference
+    - Speaker
+  location: "Durham University"
+  period: "July 2025"
+  title: "Role of magnetic fields in ram pressure stripping of satellite galaxies in the circumgalactic medium"
+
+- event: "Cardiff-University of Illinois Gas in Galaxies"
+  categories:
+    - Research
+  tags:
+    - Workshop
+    - Speaker
+  location: "Cardiff"
+  period: "July 2025"
+  title: "Role of magnetic fields in ram pressure stripping of satellite galaxies in the circumgalactic medium"
+
+- event: "Joint UKRI CDT Conference in AI, ML and Advanced Computing, Interactive AI and Practice-Oriented AI"
+  categories:
+    - Research
+  tags:
+    - Conference
+    - Speaker
+  location: "Bristol"
+  period: "June 2025"
+  title: "HPC in Astrophysics"
+
+- event: "KILOGAS Collaboration Meeting and Busy Week"
+  categories:
+    - Research
+  tags:
+    - Conference
+    - Speaker
+  location: "Cardiff University/Prifysgol Caerdydd"
+  period: "May 2025"
+  title: "Collaboration meeting"
+
+- event: "Astronomy Forum"
+  categories:
+    - Research
+  tags:
+    - Speaker
+  location: "Cardiff"
+  period: "May 2025"
+  title: "Role of magnetic fields in ram pressure stripping of satellite galaxies in the circumgalactic medium"
+
+- event: "Virgo Meeting"
+  categories:
+    - Research
+  tags:
+    - Conference
+    - Speaker
+  location: "University of Sussex"
+  period: "January 2025"
+  title: "Impact of magnetic fields on ram pressure stripping of satellite galaxies"
+
+- event: "Galaxies Meeting"
+  categories:
+    - Research
+  tags:
+    - Speaker
+  location: "Cardiff"
+  period: "November 2024"
+  title: "Role of magnetic fields in simulations of satellite galaxy ram pressure stripping"
+
+- event: "AIMLAC AI Conference"
+  categories:
+    - Research
+  tags:
+    - Conference
+  location: "Swansea University/Prifysgol Abertawe"
+  period: "June 2024"
+  title: "Conference"
+
+- event: "Schools Outreach"
+  categories:
+    - Research Culture
+  tags:
+    - Speaker
+  location: "Cathays High School, Cardiff"
+  period: "March 2024"
+  title: "What does an Astronomy PhD Student do?"
+
+- event: "Building Galaxies From Scratch"
+  categories:
+    - Research
+  tags:
+    - Conference
+    - Poster
+  location: "Universität Wien, Vienna"
+  period: "February 2024"
+  title: "Poster: Role of Magnetic Fields in Ram Pressure Stripping of Satellite Galaxies in the Circumgalactic Medium"
+
+- event: "Behind the Research"
+  categories:
+    - Science Communication
+    - Invited
+  tags:
+    - Speaker
+    - Livestream
+  location: "Twitch"
+  period: "October 2023"
+  title: "(Out)reach for the stars!"
+
+- event: "Si Mon Sci Comm Con"
+  categories:
+    - Science Communication
+  tags:
+    - Speaker
+  location: "Bath"
+  period: "September 2023"
+  title: "Flash Talk: Simulations of accretion in hierarchical triple systems"
+
+- event: "Simon Clark's YouTube channel"
+  categories:
+    - Science Communication
+    - Invited
+  tags:
+    - Video
+  title: "YouTube Guest Appearance"
+  location: "Simon Clark"
+  period: "May 2023"
+  details: "The fatal flaw in The Martian's ending"
+
+- event: "UK National Astronomy Meeting (NAM) 2022"
+  categories:
+    - Research
+  tags:
+    - Conference
+  location: "University of Warwick/Online"
+  period: "July 2022"
