@@ -37,6 +37,11 @@
         <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].email_label | default: "Email" }}</a></li>
       {% endif %}
 
+      {% if author.links %}
+        {% for link in author.links %}
+          <li><a href="{{ link.url }}">{% if link.icon %}<i class="{{ link.icon }} fa-fw icon-pad-right" aria-hidden="true"></i>{% endif %}{{ link.label }}</a></li>
+        {% endfor %}
+      {% else %}
       <!-- Font Awesome and Academicons icons / Academic websites -->
       {% if author.arxiv %}
         <li><a href="{{ author.arxiv }}"><i class="ai ai-arxiv ai-fw icon-pad-right"></i>arXiv</a></li>
@@ -163,6 +168,7 @@
       {% if author.zhihu %}
       <li><a href="{{ author.zhihu }}"><i class="fab fa-fw fa-zhihu icon-pad-right" aria-hidden="true"></i>Zhihu</a></li>
       {% endif %}      
+      {% endif %}
     </ul>
   </div>
 </div>

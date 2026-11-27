@@ -8,7 +8,7 @@ main:
   - title: "Research"
     url: /research/
 
-  - title: "Science Communication"
+  - title: "SciComm"
     url: /sci-comm/
 
   - title: "Speaking and Outreach"
@@ -19,11 +19,9 @@ main:
 
   - title: "Projects"
     url: /projects/
-
     
   - title: "Contact"
     url: /contact/   
-  #- title: "PhD Your Way (offsite)"
-  #  url: "https://sites.google.com/view/phd-your-way"
+
         
   
