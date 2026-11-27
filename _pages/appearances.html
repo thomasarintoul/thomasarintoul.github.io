@@ -12,7 +12,7 @@ Selected appearances and outreach activities are listed below. Some older engage
     All
   </button>
 
-  {% assign categories = "Research,Research Culture,Training and Facilitation,Invited,Science Communication,Outreach" | split: "," %}
+  {% assign categories = "Research,Science Communication,Research Culture,Training and Facilitation,Invited" | split: "," %}
   {% for category in categories %}
   <button class="talk-filter {{ category | slugify }}" type="button" data-filter="{{ category | slugify }}" aria-pressed="false">
     {{ category }}
@@ -121,7 +121,7 @@ Selected appearances and outreach activities are listed below. Some older engage
 
 .talk-tag.training-and-facilitation,
 .talk-filter.training-and-facilitation {
-  --tag-color: #56B4E9;
+  --tag-color: #35bb7d;
 }
 
 .talk-tag.invited,
